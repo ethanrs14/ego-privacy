@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ego — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f8;
+      --fg: #0d0d0d;
+      --muted: #6e6e80;
+      --card: #ffffff;
+      --border: #e5e5e7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #212121;
+        --fg: #ececec;
+        --muted: #9b9b9b;
+        --card: #2f2f2f;
+        --border: #444;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 0.35rem; }
+    h2 { font-size: 1.1rem; margin: 2rem 0 0.6rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem 1.35rem;
+    }
+    ul { padding-left: 1.2rem; }
+    li { margin: 0.35rem 0; }
+    a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Ego Privacy Policy</h1>
+    <p class="meta">Last updated: 16 July 2026</p>
+
+    <div class="card">
+      <p>
+        Ego (“the App”) is a local-first AI chat application for iOS and Android.
+        This policy explains what data the App handles and what stays on your device.
+      </p>
+
+      <h2>1. Data stored on your device</h2>
+      <p>By default, the following stay on your device and are not sent to our servers:</p>
+      <ul>
+        <li>Chat conversations and message history</li>
+        <li>Downloaded AI models (GGUF files)</li>
+        <li>User memory / profile facts you choose to save</li>
+        <li>App settings (including optional API keys you enter)</li>
+        <li>Photos, files, and attachments you import into chats</li>
+      </ul>
+      <p>We do not operate a backend that receives your chats for the core local experience.</p>
+
+      <h2>2. Optional network features</h2>
+      <p>If you enable them, the App may contact third parties:</p>
+      <ul>
+        <li>
+          <strong>Model catalogue / downloads</strong> — Hugging Face Hub, to list and
+          download models you choose.
+        </li>
+        <li>
+          <strong>Web search</strong> — Brave Search or Tavily, using an API key
+          <em>you</em> provide. Search queries and related content are sent to that provider.
+        </li>
+        <li>
+          <strong>Remote server</strong> — messages and attachments may be sent to a server
+          you configure (e.g. LM Studio / Ollama on your PC via LAN or Tailscale).
+        </li>
+      </ul>
+      <p>
+        Those services have their own privacy policies. We do not receive a copy of that
+        traffic.
+      </p>
+
+      <h2>3. Permissions</h2>
+      <ul>
+        <li><strong>Photos / camera</strong> — only to attach images for vision-capable models.</li>
+        <li><strong>Files</strong> — only to attach documents you select.</li>
+        <li><strong>Internet</strong> — model downloads, optional web search, optional remote server.</li>
+      </ul>
+
+      <h2>4. Analytics &amp; advertising</h2>
+      <p>Ego does not include third-party advertising or analytics SDKs that track you across apps.</p>
+
+      <h2>5. Children</h2>
+      <p>The App is not directed at children under 13. Do not use it if you are under that age.</p>
+
+      <h2>6. Changes</h2>
+      <p>
+        We may update this policy. The “Last updated” date at the top will change when we do.
+        Continued use of the App after an update means you accept the revised policy.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        Questions about privacy:
+        <a href="mailto:ethan.ratnarajah@gmail.com">ethan.ratnarajah@gmail.com</a>
+        <!-- Replace with your real contact email before publishing. -->
+      </p>
+    </div>
+  </main>
+</body>
+</html>
