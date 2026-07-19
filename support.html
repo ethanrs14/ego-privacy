@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -7,107 +7,116 @@
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" href="favicon.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f7f7f8;
-      --fg: #0d0d0d;
-      --muted: #6e6e80;
-      --card: #ffffff;
-      --border: #e5e5e7;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #212121;
-        --fg: #ececec;
-        --muted: #9b9b9b;
-        --card: #2f2f2f;
-        --border: #444;
-      }
-    }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      line-height: 1.55;
-    }
-    main {
-      max-width: 40rem;
-      margin: 0 auto;
-      padding: 2.5rem 1.25rem 4rem;
-    }
-    h1 { font-size: 1.75rem; margin: 0 0 0.35rem; text-align: center; }
-    h2 { font-size: 1.1rem; margin: 2rem 0 0.6rem; }
-    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; text-align: center; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.25rem 1.35rem;
-    }
-    ul { padding-left: 1.2rem; }
-    li { margin: 0.35rem 0; }
-    a { color: inherit; }
-    .nav {
-      text-align: center;
-      margin-bottom: 1.25rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-    .nav a { margin: 0 0.4rem; }
-  </style>
+  <link rel="stylesheet" href="site.css" />
 </head>
 <body>
   <main>
-    <h1>Ego Chat Support</h1>
-    <p class="meta">Help &amp; contact</p>
-    <p class="nav">
-      <a href="./">Privacy</a> ·
-      <a href="./about.html">About</a> ·
-      <a href="./support.html">Support</a>
+    <p class="lang-switch">
+      <a href="?lang=fr" data-set-lang="fr">FR</a> ·
+      <a href="?lang=en" data-set-lang="en">EN</a>
     </p>
 
-    <div class="card">
-      <p>
-        Ego Chat is a local-first AI chat app for iPhone. Most features work offline once a model
-        is downloaded. Use this page if you need help.
+    <div data-lang-panel="fr">
+      <h1>Assistance Ego Chat</h1>
+      <p class="meta">Aide &amp; contact</p>
+      <p class="nav">
+        <a href="./">Confidentialité</a> ·
+        <a href="./about.html">À propos</a> ·
+        <a href="./support.html">Assistance</a>
       </p>
+      <div class="card">
+        <p>
+          Ego Chat est une app de chat IA local-first pour iPhone. La plupart des fonctions marchent
+          hors ligne une fois un modèle téléchargé. Utilisez cette page si vous avez besoin d’aide.
+        </p>
 
-      <h2>Contact</h2>
-      <p>
-        Email:
-        <a href="mailto:ethan.ratnarajah@gmail.com">ethan.ratnarajah@gmail.com</a>
+        <h2>Contact</h2>
+        <p>
+          E-mail :
+          <a href="mailto:ethan.ratnarajah@gmail.com">ethan.ratnarajah@gmail.com</a>
+        </p>
+        <p>Indiquez le modèle d’iPhone, la version d’iOS et une courte description du problème.</p>
+
+        <h2>Questions fréquentes</h2>
+        <ul>
+          <li>
+            <strong>Pas de modèle / réponses lentes</strong> — Ouvrez <em>Modèles</em>, choisissez un GGUF
+            léger (ex. Gemma 2 2B ou Llama 3.2 3B), attendez le téléchargement, puis chargez-le.
+            Les modèles plus gros demandent plus de RAM et seront plus lents.
+          </li>
+          <li>
+            <strong>Historique</strong> — Les conversations restent uniquement sur l’appareil.
+            Désinstaller l’app ou effacer ses données les supprime.
+          </li>
+          <li>
+            <strong>Recherche web</strong> — Optionnelle. Nécessite votre propre clé API Brave ou Tavily
+            dans Réglages.
+          </li>
+          <li>
+            <strong>Serveur distant</strong> — Optionnel. Pointez Ego Chat vers LM Studio / Ollama
+            (compatible OpenAI) sur votre PC via Wi‑Fi ou Tailscale.
+          </li>
+          <li>
+            <strong>Confidentialité</strong> — Voir la
+            <a href="./">politique de confidentialité</a>.
+          </li>
+        </ul>
+
+        <h2>Délai de réponse</h2>
+        <p>Nous visons une réponse sous quelques jours ouvrés.</p>
+      </div>
+    </div>
+
+    <div data-lang-panel="en" hidden>
+      <h1>Ego Chat Support</h1>
+      <p class="meta">Help &amp; contact</p>
+      <p class="nav">
+        <a href="./">Privacy</a> ·
+        <a href="./about.html">About</a> ·
+        <a href="./support.html">Support</a>
       </p>
-      <p>Please include your device model, iOS version, and a short description of the issue.</p>
+      <div class="card">
+        <p>
+          Ego Chat is a local-first AI chat app for iPhone. Most features work offline once a model
+          is downloaded. Use this page if you need help.
+        </p>
 
-      <h2>Common questions</h2>
-      <ul>
-        <li>
-          <strong>No model / slow replies</strong> — Open <em>Models</em>, pick a small GGUF
-          (e.g. Gemma 2 2B or Llama 3.2 3B), wait for download, then load it. Larger models need
-          more RAM and will be slower.
-        </li>
-        <li>
-          <strong>Chat history</strong> — Conversations are stored on your device only. Uninstalling
-          the app or clearing app data deletes them.
-        </li>
-        <li>
-          <strong>Web search</strong> — Optional. Needs your own Brave or Tavily API key in Settings.
-        </li>
-        <li>
-          <strong>Remote server</strong> — Optional. Point Ego Chat at LM Studio / Ollama (OpenAI-compatible)
-          on your PC via Wi‑Fi or Tailscale.
-        </li>
-        <li>
-          <strong>Privacy</strong> — See the
-          <a href="./">privacy policy</a>.
-        </li>
-      </ul>
+        <h2>Contact</h2>
+        <p>
+          Email:
+          <a href="mailto:ethan.ratnarajah@gmail.com">ethan.ratnarajah@gmail.com</a>
+        </p>
+        <p>Please include your device model, iOS version, and a short description of the issue.</p>
 
-      <h2>Response time</h2>
-      <p>We aim to reply within a few business days.</p>
+        <h2>Common questions</h2>
+        <ul>
+          <li>
+            <strong>No model / slow replies</strong> — Open <em>Models</em>, pick a small GGUF
+            (e.g. Gemma 2 2B or Llama 3.2 3B), wait for download, then load it. Larger models need
+            more RAM and will be slower.
+          </li>
+          <li>
+            <strong>Chat history</strong> — Conversations are stored on your device only. Uninstalling
+            the app or clearing app data deletes them.
+          </li>
+          <li>
+            <strong>Web search</strong> — Optional. Needs your own Brave or Tavily API key in Settings.
+          </li>
+          <li>
+            <strong>Remote server</strong> — Optional. Point Ego Chat at LM Studio / Ollama (OpenAI-compatible)
+            on your PC via Wi‑Fi or Tailscale.
+          </li>
+          <li>
+            <strong>Privacy</strong> — See the
+            <a href="./">privacy policy</a>.
+          </li>
+        </ul>
+
+        <h2>Response time</h2>
+        <p>We aim to reply within a few business days.</p>
+      </div>
     </div>
   </main>
+  <script src="site.js"></script>
 </body>
 </html>

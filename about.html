@@ -1,99 +1,92 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ego Chat — On-device AI chat</title>
+  <title>Ego Chat — Chat IA local</title>
   <meta name="description" content="Ego Chat is a local-first AI chat app for iPhone. Your conversations stay on your device." />
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" href="favicon.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f7f7f8;
-      --fg: #0d0d0d;
-      --muted: #6e6e80;
-      --card: #ffffff;
-      --border: #e5e5e7;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #212121;
-        --fg: #ececec;
-        --muted: #9b9b9b;
-        --card: #2f2f2f;
-        --border: #444;
-      }
-    }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      line-height: 1.55;
-    }
-    main {
-      max-width: 40rem;
-      margin: 0 auto;
-      padding: 2.5rem 1.25rem 4rem;
-    }
-    h1 { font-size: 2rem; margin: 0 0 0.35rem; text-align: center; }
-    h2 { font-size: 1.1rem; margin: 2rem 0 0.6rem; }
-    .meta { color: var(--muted); font-size: 1rem; margin-bottom: 1.5rem; text-align: center; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.25rem 1.35rem;
-    }
-    ul { padding-left: 1.2rem; }
-    li { margin: 0.35rem 0; }
-    a { color: inherit; }
-    .nav {
-      text-align: center;
-      margin-bottom: 1.25rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-    .nav a { margin: 0 0.4rem; }
-  </style>
+  <link rel="stylesheet" href="site.css" />
 </head>
 <body>
   <main>
-    <h1>Ego Chat</h1>
-    <p class="meta">On-device AI chat for iPhone.<br />Your conversations stay on your device.</p>
-    <p class="nav">
-      <a href="./about.html">About</a> ·
-      <a href="./">Privacy</a> ·
-      <a href="./support.html">Support</a>
+    <p class="lang-switch">
+      <a href="?lang=fr" data-set-lang="fr">FR</a> ·
+      <a href="?lang=en" data-set-lang="en">EN</a>
     </p>
 
-    <div class="card">
-      <p>
-        Ego Chat runs language models <strong>locally</strong> on your iPhone. Download a GGUF model,
-        chat offline, and keep history on-device — with optional web search or a remote server
-        (LM Studio / Ollama) when you want more power.
+    <div data-lang-panel="fr">
+      <h1 class="hero">Ego Chat</h1>
+      <p class="meta large">Chat IA local sur iPhone.<br />Vos conversations restent sur l’appareil.</p>
+      <p class="nav">
+        <a href="./about.html">À propos</a> ·
+        <a href="./">Confidentialité</a> ·
+        <a href="./support.html">Assistance</a>
       </p>
+      <div class="card">
+        <p>
+          Ego Chat fait tourner des modèles de langage <strong>localement</strong> sur votre iPhone.
+          Téléchargez un modèle GGUF, discutez hors ligne, et gardez l’historique sur l’appareil —
+          avec recherche web ou serveur distant optionnels (LM Studio / Ollama) si vous voulez plus de puissance.
+        </p>
 
-      <h2>Highlights</h2>
-      <ul>
-        <li>Local-first chat with on-device models</li>
-        <li>Model catalogue with RAM compatibility hints</li>
-        <li>Optional vision attachments, memory, and web search</li>
-        <li>Optional remote OpenAI-compatible server</li>
-      </ul>
+        <h2>Points clés</h2>
+        <ul>
+          <li>Chat local-first avec modèles sur l’appareil</li>
+          <li>Catalogue de modèles avec indices de compatibilité RAM</li>
+          <li>Pièces jointes vision, mémoire et recherche web (optionnels)</li>
+          <li>Serveur distant compatible OpenAI (optionnel)</li>
+        </ul>
 
-      <h2>Get the app</h2>
-      <p>Available on the App Store as <strong>Ego Chat</strong>.</p>
+        <h2>Télécharger l’app</h2>
+        <p>Disponible sur l’App Store sous le nom <strong>Ego Chat</strong>.</p>
 
-      <h2>Contact</h2>
-      <p>
-        <a href="mailto:ethan.ratnarajah@gmail.com">ethan.ratnarajah@gmail.com</a>
-        · <a href="./support.html">Support</a>
-        · <a href="./">Privacy Policy</a>
+        <h2>Contact</h2>
+        <p>
+          <a href="mailto:ethan.ratnarajah@gmail.com">ethan.ratnarajah@gmail.com</a>
+          · <a href="./support.html">Assistance</a>
+          · <a href="./">Confidentialité</a>
+        </p>
+      </div>
+    </div>
+
+    <div data-lang-panel="en" hidden>
+      <h1 class="hero">Ego Chat</h1>
+      <p class="meta large">On-device AI chat for iPhone.<br />Your conversations stay on your device.</p>
+      <p class="nav">
+        <a href="./about.html">About</a> ·
+        <a href="./">Privacy</a> ·
+        <a href="./support.html">Support</a>
       </p>
+      <div class="card">
+        <p>
+          Ego Chat runs language models <strong>locally</strong> on your iPhone. Download a GGUF model,
+          chat offline, and keep history on-device — with optional web search or a remote server
+          (LM Studio / Ollama) when you want more power.
+        </p>
+
+        <h2>Highlights</h2>
+        <ul>
+          <li>Local-first chat with on-device models</li>
+          <li>Model catalogue with RAM compatibility hints</li>
+          <li>Optional vision attachments, memory, and web search</li>
+          <li>Optional remote OpenAI-compatible server</li>
+        </ul>
+
+        <h2>Get the app</h2>
+        <p>Available on the App Store as <strong>Ego Chat</strong>.</p>
+
+        <h2>Contact</h2>
+        <p>
+          <a href="mailto:ethan.ratnarajah@gmail.com">ethan.ratnarajah@gmail.com</a>
+          · <a href="./support.html">Support</a>
+          · <a href="./">Privacy Policy</a>
+        </p>
+      </div>
     </div>
   </main>
+  <script src="site.js"></script>
 </body>
 </html>
