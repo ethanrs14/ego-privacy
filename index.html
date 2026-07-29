@@ -18,7 +18,7 @@
 
     <div data-lang-panel="fr">
       <h1>Politique de confidentialité Ego Chat</h1>
-      <p class="meta">Dernière mise à jour : 16 juillet 2026</p>
+      <p class="meta">Dernière mise à jour : 29 juillet 2026</p>
       <p class="nav">
         <a href="./about.html">À propos</a> ·
         <a href="./">Confidentialité</a> ·
@@ -39,22 +39,35 @@
           <li>Réglages de l’app (y compris les clés API optionnelles que vous saisissez)</li>
           <li>Photos, fichiers et pièces jointes importés dans les chats</li>
         </ul>
-        <p>Nous n’exploitons pas de backend qui reçoit vos chats pour l’expérience locale de base.</p>
+        <p>Nous n’exploitons pas de backend qui reçoit vos chats pour l’expérience locale de base. L’inférence locale s’exécute sur votre appareil.</p>
 
-        <h2>2. Fonctionnalités réseau optionnelles</h2>
-        <p>Si vous les activez, l’App peut contacter des tiers :</p>
+        <h2>2. Consentement in-app</h2>
+        <p>
+          Avant tout partage de données personnelles avec un tiers, Ego Chat affiche une invite qui
+          indique <strong>quoi</strong> est envoyé, <strong>à qui</strong>, et demande votre autorisation
+          (Autoriser / Ne pas autoriser). Une politique de confidentialité seule ne suffit pas : le
+          partage n’a lieu qu’après ce consentement explicite dans l’app.
+        </p>
+
+        <h2>3. Fonctionnalités réseau optionnelles</h2>
+        <p>Si vous les activez <em>et</em> les autorisez, l’App peut contacter des tiers :</p>
         <ul>
           <li>
-            <strong>Catalogue / téléchargements de modèles</strong> — Hugging Face Hub, pour lister et
-            télécharger les modèles que vous choisissez.
+            <strong>Catalogue / téléchargements de modèles</strong> — Hugging Face Hub
+            (<a href="https://huggingface.co/privacy">politique Hugging Face</a>), pour lister et
+            télécharger les modèles que vous choisissez. Les messages de chat ne sont pas envoyés.
           </li>
           <li>
-            <strong>Recherche web</strong> — Brave Search ou Tavily, avec une clé API
-            <em>que vous</em> fournissez. Les requêtes et contenus associés sont envoyés à ce fournisseur.
+            <strong>Recherche web</strong> — Brave Search, Tavily, ou votre instance SearXNG, avec
+            la configuration / clé API <em>que vous</em> fournissez. Le texte de votre message sert de
+            requête. Voir les politiques de
+            <a href="https://brave.com/privacy/browser/">Brave</a> et
+            <a href="https://tavily.com/privacy">Tavily</a> (SearXNG dépend de l’instance que vous choisissez).
           </li>
           <li>
-            <strong>Serveur distant</strong> — messages et pièces jointes peuvent être envoyés à un serveur
-            que vous configurez (ex. LM Studio / Ollama sur votre PC via Wi‑Fi ou Tailscale).
+            <strong>Serveur distant</strong> — messages et pièces jointes (y compris photos) peuvent être
+            envoyés à l’URL compatible OpenAI que vous configurez (ex. LM Studio / Ollama sur votre PC,
+            ou une API cloud si vous saisissez son adresse). Ce destinataire est entièrement choisi par vous.
           </li>
         </ul>
         <p>
@@ -62,26 +75,27 @@
           ce trafic.
         </p>
 
-        <h2>3. Autorisations</h2>
+        <h2>4. Autorisations</h2>
         <ul>
-          <li><strong>Photos / caméra</strong> — uniquement pour joindre des images aux modèles vision.</li>
+          <li><strong>Photos / caméra</strong> — uniquement pour joindre des images au modèle que vous avez sélectionné (traitement local par défaut, ou serveur distant si vous l’avez activé et autorisé).</li>
           <li><strong>Fichiers</strong> — uniquement pour joindre des documents que vous sélectionnez.</li>
           <li><strong>Internet</strong> — téléchargements de modèles, recherche web optionnelle, serveur distant optionnel.</li>
         </ul>
 
-        <h2>4. Analytics &amp; publicité</h2>
+        <h2>5. Analytics &amp; publicité</h2>
         <p>Ego Chat n’intègre pas de SDK publicitaires ou d’analytics tiers qui vous suivent entre apps.</p>
 
-        <h2>5. Enfants</h2>
+        <h2>6. Enfants</h2>
         <p>L’App n’est pas destinée aux enfants de moins de 13 ans. Ne l’utilisez pas si vous avez moins de cet âge.</p>
 
-        <h2>6. Modifications</h2>
+        <h2>7. Modifications</h2>
         <p>
           Nous pouvons mettre à jour cette politique. La date « Dernière mise à jour » en haut changera alors.
-          Continuer à utiliser l’App après une mise à jour vaut acceptation de la politique révisée.
+          Les fonctionnalités qui partagent des données continueront de demander un consentement in-app
+          avant tout envoi.
         </p>
 
-        <h2>7. Contact</h2>
+        <h2>8. Contact</h2>
         <p>
           Questions sur la confidentialité :
           <a href="mailto:ethan.ratnarajah@gmail.com">ethan.ratnarajah@gmail.com</a>
@@ -91,7 +105,7 @@
 
     <div data-lang-panel="en" hidden>
       <h1>Ego Chat Privacy Policy</h1>
-      <p class="meta">Last updated: 16 July 2026</p>
+      <p class="meta">Last updated: 29 July 2026</p>
       <p class="nav">
         <a href="./about.html">About</a> ·
         <a href="./">Privacy</a> ·
@@ -112,22 +126,35 @@
           <li>App settings (including optional API keys you enter)</li>
           <li>Photos, files, and attachments you import into chats</li>
         </ul>
-        <p>We do not operate a backend that receives your chats for the core local experience.</p>
+        <p>We do not operate a backend that receives your chats for the core local experience. Local inference runs on your device.</p>
 
-        <h2>2. Optional network features</h2>
-        <p>If you enable them, the App may contact third parties:</p>
+        <h2>2. In-app consent</h2>
+        <p>
+          Before any personal data is shared with a third party, Ego Chat shows a prompt that
+          discloses <strong>what</strong> is sent, <strong>who</strong> receives it, and asks for your
+          permission (Allow / Don’t Allow). A privacy policy alone is not sufficient: sharing only
+          happens after this explicit in-app consent.
+        </p>
+
+        <h2>3. Optional network features</h2>
+        <p>If you enable <em>and</em> allow them, the App may contact third parties:</p>
         <ul>
           <li>
-            <strong>Model catalogue / downloads</strong> — Hugging Face Hub, to list and
-            download models you choose.
+            <strong>Model catalogue / downloads</strong> — Hugging Face Hub
+            (<a href="https://huggingface.co/privacy">Hugging Face privacy policy</a>), to list and
+            download models you choose. Chat messages are not sent.
           </li>
           <li>
-            <strong>Web search</strong> — Brave Search or Tavily, using an API key
-            <em>you</em> provide. Search queries and related content are sent to that provider.
+            <strong>Web search</strong> — Brave Search, Tavily, or your SearXNG instance, using
+            configuration / an API key <em>you</em> provide. Your message text is used as the search
+            query. See
+            <a href="https://brave.com/privacy/browser/">Brave</a> and
+            <a href="https://tavily.com/privacy">Tavily</a> policies (SearXNG depends on the instance you choose).
           </li>
           <li>
-            <strong>Remote server</strong> — messages and attachments may be sent to a server
-            you configure (e.g. LM Studio / Ollama on your PC via LAN or Tailscale).
+            <strong>Remote server</strong> — messages and attachments (including photos) may be sent to
+            the OpenAI-compatible URL you configure (e.g. LM Studio / Ollama on your PC, or a cloud API
+            if you enter its address). That recipient is entirely chosen by you.
           </li>
         </ul>
         <p>
@@ -135,26 +162,26 @@
           traffic.
         </p>
 
-        <h2>3. Permissions</h2>
+        <h2>4. Permissions</h2>
         <ul>
-          <li><strong>Photos / camera</strong> — only to attach images for vision-capable models.</li>
+          <li><strong>Photos / camera</strong> — only to attach images for the model you selected (on-device by default, or your remote server if you enabled and allowed it).</li>
           <li><strong>Files</strong> — only to attach documents you select.</li>
           <li><strong>Internet</strong> — model downloads, optional web search, optional remote server.</li>
         </ul>
 
-        <h2>4. Analytics &amp; advertising</h2>
+        <h2>5. Analytics &amp; advertising</h2>
         <p>Ego Chat does not include third-party advertising or analytics SDKs that track you across apps.</p>
 
-        <h2>5. Children</h2>
+        <h2>6. Children</h2>
         <p>The App is not directed at children under 13. Do not use it if you are under that age.</p>
 
-        <h2>6. Changes</h2>
+        <h2>7. Changes</h2>
         <p>
           We may update this policy. The “Last updated” date at the top will change when we do.
-          Continued use of the App after an update means you accept the revised policy.
+          Features that share data will continue to require in-app consent before any transmission.
         </p>
 
-        <h2>7. Contact</h2>
+        <h2>8. Contact</h2>
         <p>
           Questions about privacy:
           <a href="mailto:ethan.ratnarajah@gmail.com">ethan.ratnarajah@gmail.com</a>
